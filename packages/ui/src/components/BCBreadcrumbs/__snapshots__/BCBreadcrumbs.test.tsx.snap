@@ -1,0 +1,173 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`BCBreadcrumbs > Snapshot > should match snapshot with basic breadcrumbs 1`] = `
+<div>
+  <nav
+    class="MuiTypography-root MuiTypography-body1 MuiBreadcrumbs-root css-ry1yrh-MuiTypography-root-MuiBreadcrumbs-root"
+  >
+    <ol
+      class="MuiBreadcrumbs-ol css-1uwp4ue-MuiBreadcrumbs-ol"
+    >
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <a
+          class="MuiTypography-root MuiTypography-body2 MuiLink-root MuiLink-underlineHover css-j1rh5f-MuiTypography-root-MuiLink-root"
+          href="/"
+        >
+          Home
+        </a>
+      </li>
+      <li
+        aria-hidden="true"
+        class="MuiBreadcrumbs-separator css-welctd-MuiBreadcrumbs-separator"
+      >
+        /
+      </li>
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <a
+          class="MuiTypography-root MuiTypography-body2 MuiLink-root MuiLink-underlineHover css-j1rh5f-MuiTypography-root-MuiLink-root"
+          href="/products"
+        >
+          Products
+        </a>
+      </li>
+      <li
+        aria-hidden="true"
+        class="MuiBreadcrumbs-separator css-welctd-MuiBreadcrumbs-separator"
+      >
+        /
+      </li>
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <p
+          class="MuiTypography-root MuiTypography-body1 css-12lsrs7-MuiTypography-root"
+        >
+          Details
+        </p>
+      </li>
+    </ol>
+  </nav>
+</div>
+`;
+
+exports[`BCBreadcrumbs > Snapshot > should match snapshot with collapsed items 1`] = `
+<div>
+  <nav
+    class="MuiTypography-root MuiTypography-body1 MuiBreadcrumbs-root css-ry1yrh-MuiTypography-root-MuiBreadcrumbs-root"
+  >
+    <ol
+      class="MuiBreadcrumbs-ol css-1uwp4ue-MuiBreadcrumbs-ol"
+    >
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <a
+          class="MuiTypography-root MuiTypography-body2 MuiLink-root MuiLink-underlineHover css-j1rh5f-MuiTypography-root-MuiLink-root"
+          href="/"
+        >
+          Home
+        </a>
+      </li>
+      <li
+        aria-hidden="true"
+        class="MuiBreadcrumbs-separator css-welctd-MuiBreadcrumbs-separator"
+      >
+        /
+      </li>
+      <li>
+        <button
+          aria-label="Show path"
+          class="MuiButtonBase-root css-1cxv0oq-MuiButtonBase-root-MuiBreadcrumbCollapsed-root"
+          tabindex="0"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1evybmy-MuiSvgIcon-root"
+            data-testid="MoreHorizIcon"
+            focusable="false"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"
+            />
+          </svg>
+        </button>
+      </li>
+      <li
+        aria-hidden="true"
+        class="MuiBreadcrumbs-separator css-welctd-MuiBreadcrumbs-separator"
+      >
+        /
+      </li>
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <p
+          class="MuiTypography-root MuiTypography-body1 css-12lsrs7-MuiTypography-root"
+        >
+          Current
+        </p>
+      </li>
+    </ol>
+  </nav>
+</div>
+`;
+
+exports[`BCBreadcrumbs > Snapshot > should match snapshot with custom separator 1`] = `
+<div>
+  <nav
+    class="MuiTypography-root MuiTypography-body1 MuiBreadcrumbs-root css-ry1yrh-MuiTypography-root-MuiBreadcrumbs-root"
+  >
+    <ol
+      class="MuiBreadcrumbs-ol css-1uwp4ue-MuiBreadcrumbs-ol"
+    >
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <a
+          class="MuiTypography-root MuiTypography-body2 MuiLink-root MuiLink-underlineHover css-j1rh5f-MuiTypography-root-MuiLink-root"
+          href="/"
+        >
+          Home
+        </a>
+      </li>
+      <li
+        aria-hidden="true"
+        class="MuiBreadcrumbs-separator css-welctd-MuiBreadcrumbs-separator"
+      >
+        ›
+      </li>
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <a
+          class="MuiTypography-root MuiTypography-body2 MuiLink-root MuiLink-underlineHover css-j1rh5f-MuiTypography-root-MuiLink-root"
+          href="/products"
+        >
+          Products
+        </a>
+      </li>
+      <li
+        aria-hidden="true"
+        class="MuiBreadcrumbs-separator css-welctd-MuiBreadcrumbs-separator"
+      >
+        ›
+      </li>
+      <li
+        class="MuiBreadcrumbs-li"
+      >
+        <p
+          class="MuiTypography-root MuiTypography-body1 css-12lsrs7-MuiTypography-root"
+        >
+          Details
+        </p>
+      </li>
+    </ol>
+  </nav>
+</div>
+`;

@@ -1,0 +1,131 @@
+# ============================================
+# Dependencies
+# ============================================
+# Node modules are installed via package manager
+node_modules/
+
+# ============================================
+# Build Outputs
+# ============================================
+# Vite build outputs
+dist/
+dist-ssr/
+
+# TypeScript build information
+*.tsbuildinfo
+.tsbuildinfo
+
+# ============================================
+# Package Manager Files
+# ============================================
+# Yarn Berry (v2+) cache and state files
+.yarn/cache/
+.yarn/install-state.gz
+.yarn/build-state.yml
+.yarn/unplugged/
+.pnp.*
+
+# NPM/Yarn log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================
+# Logs & Debug Files
+# ============================================
+logs/
+*.log
+
+# ============================================
+# Environment & Configuration
+# ============================================
+# Local environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+*.local
+
+# ============================================
+# Testing & Coverage
+# ============================================
+# Test coverage reports
+coverage/
+.nyc_output/
+*.lcov
+
+# Cypress artifacts
+cypress/screenshots/
+cypress/videos/
+
+# ============================================
+# IDE & Editor Files
+# ============================================
+# VSCode (allow extensions.json for recommended extensions)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains IDEs (IntelliJ, WebStorm)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ============================================
+# Operating System Files
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Temporary & Cache Files
+# ============================================
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+.vite/
+
+# ============================================
+# Storybook
+# ============================================
+storybook-static/
+
+# ============================================
+# Miscellaneous
+# ============================================
+# Hot Module Replacement
+*.hot-update.json
+*.hot-update.js

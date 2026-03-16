@@ -1,0 +1,56 @@
+{
+  "name": "@optum-mcp/benefit-central-core-component-library",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "tools/*"
+  ],
+  "devDependencies": {
+    "commitizen": "^4.3.1",
+    "cz-conventional-changelog": "^3.3.0",
+    "eslint": "^9.39.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.8.1"
+  },
+  "scripts": {
+    "prepare": "husky || true",
+    "commit": "cz",
+    "app:playground": "yarn workspace @optum-mcp/apps-playground",
+    "pkg:ui": "yarn workspace @optum-mcp/bc-component-lib",
+    "lint": "yarn workspaces foreach --all run lint",
+    "lint:fix": "yarn workspaces foreach --all run lint:fix",
+    "format": "yarn workspaces foreach --all run format --write",
+    "format:check": "yarn workspaces foreach --all run format:check",
+    "build": "yarn workspaces foreach -Apt run build",
+    "clean": "yarn workspaces foreach --all run clean",
+    "test": "yarn pkg:ui test",
+    "test:component": "yarn pkg:ui test:component",
+    "storybook": "yarn app:playground storybook",
+    "build-storybook": "yarn app:playground build-storybook",
+    "test:stories": "yarn app:playground test:stories"
+  },
+  "lint-staged": {
+    "packages/ui/src/**/*.{ts,tsx}": [
+      "eslint --config packages/ui/eslint.config.js --fix",
+      "prettier --write"
+    ],
+    "apps/playground/src/**/*.{ts,tsx}": [
+      "eslint --config apps/playground/eslint.config.js --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml,css,scss}": [
+      "prettier --write"
+    ]
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog",
+      "maxHeaderWidth": 150,
+      "maxLineWidth": 150,
+      "disableScopeLowerCase": true,
+      "disableSubjectLowerCase": false
+    }
+  }
+}

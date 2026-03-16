@@ -1,0 +1,9 @@
+---
+apiVersion: v1
+metadata: 
+  askId: AIDE_0089478
+  caAgileId: 355904332268d
+  projectKey: com.optum.clientportal:ORxClientPortal-UI
+  projectFriendlyName: BenefitCentral-Core-Component-Library
+  componentType: code
+  targetQG: GATE_00

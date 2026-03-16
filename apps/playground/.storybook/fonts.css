@@ -1,0 +1,165 @@
+/* ============================================
+   Enterprise Sans - Primary sans-serif font
+   ============================================ */
+
+/* Enterprise Sans Regular */
+@font-face {
+  font-family: "Enterprise Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSans-Regular.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSans-Regular.otf") format("opentype");
+}
+
+/* Enterprise Sans Regular Italic */
+@font-face {
+  font-family: "Enterprise Sans";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSans-RegularItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSans-RegularItalic.otf") format("opentype");
+}
+
+/* Enterprise Sans Bold */
+@font-face {
+  font-family: "Enterprise Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSans-Bold.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSans-Bold.otf") format("opentype");
+}
+
+/* Enterprise Sans Bold Italic */
+@font-face {
+  font-family: "Enterprise Sans";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSans-BoldItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSans-BoldItalic.otf") format("opentype");
+}
+
+/* ============================================
+   Enterprise Sans Condensed
+   ============================================ */
+
+/* Enterprise Sans Condensed Regular */
+@font-face {
+  font-family: "Enterprise Sans Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-Regular.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-Regular.otf") format("opentype");
+}
+
+/* Enterprise Sans Condensed Regular Italic */
+@font-face {
+  font-family: "Enterprise Sans Condensed";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-RegularItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-RegularItalic.otf") format("opentype");
+}
+
+/* Enterprise Sans Condensed Bold */
+@font-face {
+  font-family: "Enterprise Sans Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-Bold.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-Bold.otf") format("opentype");
+}
+
+/* Enterprise Sans Condensed Bold Italic */
+@font-face {
+  font-family: "Enterprise Sans Condensed";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-BoldItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSans/EnterpriseSansCond-BoldItalic.otf") format("opentype");
+}
+
+/* ============================================
+   Enterprise Serif Text
+   ============================================ */
+
+/* Enterprise Serif Text Regular */
+@font-face {
+  font-family: "Enterprise Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-Regular.ttf") format("truetype"),
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-Regular.otf") format("opentype");
+}
+
+/* Enterprise Serif Text Regular Italic */
+@font-face {
+  font-family: "Enterprise Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-RegularItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-RegularItalic.otf") format("opentype");
+}
+
+/* Enterprise Serif Text Medium (500) */
+@font-face {
+  font-family: "Enterprise Serif";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-Medium.ttf") format("truetype"),
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-Medium.otf") format("opentype");
+}
+
+/* Enterprise Serif Text Medium Italic */
+@font-face {
+  font-family: "Enterprise Serif";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-MediumItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-MediumItalic.otf") format("opentype");
+}
+
+/* Enterprise Serif Text Semibold (600) */
+@font-face {
+  font-family: "Enterprise Serif";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-Semibold.ttf") format("truetype"),
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-Semibold.otf") format("opentype");
+}
+
+/* Enterprise Serif Text Semibold Italic */
+@font-face {
+  font-family: "Enterprise Serif";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src:
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-SemiboldItalic.ttf") format("truetype"),
+    url("/fonts/EnterpriseSerif/EnterpriseSerifText-SemiboldItalic.otf") format("opentype");
+}

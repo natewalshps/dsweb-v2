@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Main Bundle (ESM)",
+    "path": "dist/index.js",
+    "import": "{ CustomButton, CustomButton2, TextField }",
+    "limit": "15 KB",
+    "gzip": true,
+    "ignore": [
+      "react",
+      "react-dom",
+      "@mui/material",
+      "@mui/icons-material",
+      "@mui/system",
+      "@emotion/react",
+      "@emotion/styled",
+      "dayjs"
+    ]
+  },
+  {
+    "name": "Main Bundle (CJS)",
+    "path": "dist/index.cjs",
+    "limit": "15 KB",
+    "gzip": true,
+    "ignore": [
+      "react",
+      "react-dom",
+      "@mui/material",
+      "@mui/system",
+      "@mui/icons-material",
+      "@emotion/react",
+      "@emotion/styled",
+      "dayjs"
+    ]
+  },
+  {
+    "name": "Single Component Import",
+    "path": "dist/index.js",
+    "import": "{ CustomButton }",
+    "limit": "10 KB",
+    "gzip": true,
+    "ignore": ["react", "react-dom", "@mui/material", "@mui/system", "@emotion/react"]
+  }
+]

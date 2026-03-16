@@ -1,0 +1,161 @@
+{
+  "type": "module",
+  "name": "@optum-mcp/bc-component-lib",
+  "version": "1.0.6",
+  "description": "Reusable React UI components library built with MUI and TypeScript",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "import": "./dist/components/index.js",
+      "require": "./dist/components/index.cjs"
+    },
+    "./mui": {
+      "types": "./dist/extra/mui/index.d.ts",
+      "import": "./dist/extra/mui/index.js",
+      "require": "./dist/extra/mui/index.cjs"
+    },
+    "./hooks": {
+      "types": "./dist/hooks/index.d.ts",
+      "import": "./dist/hooks/index.js",
+      "require": "./dist/hooks/index.cjs"
+    },
+    "./utils": {
+      "types": "./dist/utils/index.d.ts",
+      "import": "./dist/utils/index.js",
+      "require": "./dist/utils/index.cjs"
+    },
+    "./themes": {
+      "types": "./dist/themes/index.d.ts",
+      "import": "./dist/themes/index.js",
+      "require": "./dist/themes/index.cjs"
+    },
+    "./fonts": {
+      "types": "./dist/fonts/index.d.ts",
+      "import": "./dist/fonts/index.js",
+      "require": "./dist/fonts/index.cjs"
+    },
+    "./fonts/enterprise-fonts.css": "./dist/fonts/enterprise-fonts.css",
+    "./icons": {
+      "types": "./dist/icons/index.d.ts",
+      "import": "./dist/icons/index.js",
+      "require": "./dist/icons/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "tsconfig.json"
+  ],
+  "sideEffects": [
+    "./dist/fonts/index.js",
+    "./dist/fonts/index.cjs",
+    "./dist/fonts/enterprise-fonts.css",
+    "*.css"
+  ],
+  "scripts": {
+    "build": "NODE_ENV=production tsup",
+    "build:dev": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rimraf dist node_modules",
+    "test": "vitest --run --coverage",
+    "test:component": "vitest --watch",
+    "test:ui": "vitest --ui",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "format": "prettier --write \"src/**/*.{ts,tsx,json,md}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,json,md}\"",
+    "type-check": "tsc --noEmit",
+    "analyze": "NODE_ENV=production tsup --metafile && npx esbuild-visualizer --metadata dist/metafile-*.json --open",
+    "size": "size-limit",
+    "size:why": "size-limit --why",
+    "prepublishOnly": "yarn build"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-dom": "^19.2.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": false
+    },
+    "react-dom": {
+      "optional": false
+    }
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fontsource-variable/open-sans": "^5.2.7",
+    "@fontsource-variable/roboto": "^5.2.9",
+    "@mui/icons-material": "^7.3.7",
+    "@mui/material": "^7.3.7",
+    "@mui/system": "^7.3.7",
+    "@mui/x-data-grid": "^8.26.0",
+    "@mui/x-date-pickers": "^8.26.0",
+    "@mui/x-tree-view": "^8.26.0",
+    "@uhg-skyline/common": "^2.4.9",
+    "@uhg-skyline/types": "^1.31.8",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.19",
+    "domhandler": "^5.0.3",
+    "dompurify": "^3.3.1",
+    "html-react-parser": "^5.2.15",
+    "react-hook-form": "^7.71.1",
+    "react-id-generator": "^3.0.2",
+    "react-router-dom": "7.13.0"
+  },
+  "devDependencies": {
+    "@size-limit/file": "^12.0.0",
+    "@size-limit/preset-small-lib": "^12.0.0",
+    "@types/react": "^19.2.10",
+    "@types/react-dom": "^19.2.3",
+    "@types/react-router-dom": "5.3.3",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "@vitest/browser-playwright": "^4.0.18",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "playwright": "^1.58.0",
+    "prettier": "^3.8.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "rimraf": "^6.1.2",
+    "size-limit": "^12.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18",
+    "vitest-browser-react": "^2.0.5"
+  },
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "mui",
+    "material-ui",
+    "typescript"
+  ],
+  "author": "Optum MCP",
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "registry": "https://centraluhg.jfrog.io/artifactory/api/npm/clientportal-npm-release-loc/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/optum-rx-pbm/benefit-central-core-component-library"
+  },
+  "engines": {
+    "node": ">=22.18.0",
+    "npm": ">=10.9.3"
+  }
+}
