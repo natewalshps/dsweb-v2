@@ -1,0 +1,47 @@
+{
+  "space": {
+    "$type": "dimension",
+    "$description": "4px-based scale. Covers every value in optum-v2 spacing.*.",
+    "0": { "$value": "0px" },
+    "0-5": { "$value": "2px" },
+    "1": { "$value": "4px" },
+    "2": { "$value": "8px" },
+    "3": { "$value": "12px" },
+    "4": { "$value": "16px" },
+    "5": { "$value": "20px" },
+    "6": { "$value": "24px" },
+    "8": { "$value": "32px" },
+    "10": { "$value": "40px" },
+    "12": { "$value": "48px" },
+    "16": { "$value": "64px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "0": { "$value": "0px" },
+    "4": { "$value": "4px" },
+    "8": { "$value": "8px" },
+    "12": { "$value": "12px" },
+    "22": { "$value": "22px" },
+    "24": { "$value": "24px" },
+    "46": { "$value": "46px" },
+    "64": { "$value": "64px" },
+    "full": { "$value": "9999px" }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "1": { "$value": "1px" },
+    "2": { "$value": "2px" },
+    "3": { "$value": "3px" },
+    "4": { "$value": "4px" },
+    "6": { "$value": "6px" }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "$description": "Carried unchanged from optum-v2.",
+    "mobile": { "$value": "321px" },
+    "narrow-tablet": { "$value": "541px" },
+    "tablet": { "$value": "769px" },
+    "desktop": { "$value": "1049px" },
+    "desktop-hd": { "$value": "1441px" }
+  }
+}

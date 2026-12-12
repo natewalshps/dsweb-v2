@@ -1,0 +1,11 @@
+{
+  "elevation": {
+    "$type": "shadow",
+    "$description": "Five shadow levels, tinted with Warm Gray. Level 1 matches the geometry of the single optum-v2 shadow (0 1px 3px). Levels 2-5 are generated.",
+    "1": { "$value": { "color": "#3D3C384D", "offsetX": "0px", "offsetY": "1px", "blur": "3px", "spread": "0px" } },
+    "2": { "$value": { "color": "#3D3C3833", "offsetX": "0px", "offsetY": "2px", "blur": "6px", "spread": "0px" } },
+    "3": { "$value": { "color": "#3D3C382E", "offsetX": "0px", "offsetY": "4px", "blur": "12px", "spread": "0px" } },
+    "4": { "$value": { "color": "#3D3C3829", "offsetX": "0px", "offsetY": "8px", "blur": "24px", "spread": "0px" } },
+    "5": { "$value": { "color": "#3D3C3833", "offsetX": "0px", "offsetY": "16px", "blur": "40px", "spread": "0px" } }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": { "$value": ["Enterprise Sans", "Arial", "sans-serif"], "$description": "Optum digital product typeface. Confirm web licensing before shipping." },
+      "serif": { "$value": ["Georgia Pro", "Georgia", "serif"], "$description": "Brand headline face for on-screen presentations. Not used in product UI today." }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "bold": { "$value": 700 },
+      "xbold": { "$value": 900 }
+    },
+    "size": {
+      "$type": "dimension",
+      "$description": "Carried unchanged from optum-v2 (1.125 modular scale). The rebrand changes color and typeface, not layout.",
+      "12-64": { "$value": "12.64px" },
+      "14-22": { "$value": "14.22px" },
+      "16": { "$value": "16px" },
+      "18": { "$value": "18px" },
+      "20-25": { "$value": "20.25px" },
+      "22-78": { "$value": "22.78px" },
+      "25-63": { "$value": "25.63px" },
+      "28-83": { "$value": "28.83px" },
+      "32-43": { "$value": "32.43px" },
+      "36-48": { "$value": "36.48px" }
+    },
+    "line-height": {
+      "$type": "dimension",
+      "16": { "$value": "16px" },
+      "18": { "$value": "18px" },
+      "20": { "$value": "20px" },
+      "22": { "$value": "22px" },
+      "24": { "$value": "24px" },
+      "28": { "$value": "28px" },
+      "31": { "$value": "31px" },
+      "32": { "$value": "32px" },
+      "35": { "$value": "35px" },
+      "36": { "$value": "36px" },
+      "39": { "$value": "39px" },
+      "40": { "$value": "40px" },
+      "44": { "$value": "44px" },
+      "48": { "$value": "48px" }
+    }
+  }
+}
