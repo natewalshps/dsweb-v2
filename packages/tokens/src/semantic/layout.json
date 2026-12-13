@@ -1,0 +1,51 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "$description": "Named spacing, same names and values as optum-v2 spacing.*.",
+    "none": { "$value": "{space.0}" },
+    "tiny": { "$value": "{space.0-5}" },
+    "xxs": { "$value": "{space.1}" },
+    "xs": { "$value": "{space.2}" },
+    "sm": { "$value": "{space.4}" },
+    "md": { "$value": "{space.6}" },
+    "md2": { "$value": "{space.8}" },
+    "lg": { "$value": "{space.10}" },
+    "xl": { "$value": "{space.16}" }
+  },
+  "shape": {
+    "$type": "dimension",
+    "$description": "Corner radii by breakpoint, same as optum-v2 border.desktop/mobile.radius. radius.md also drives shadcn --radius.",
+    "desktop": {
+      "xs": { "$value": "{radius.4}" },
+      "sm": { "$value": "{radius.8}" },
+      "md": { "$value": "{radius.12}" },
+      "lg": { "$value": "{radius.24}" },
+      "xl": { "$value": "{radius.64}" }
+    },
+    "mobile": {
+      "xs": { "$value": "{radius.4}" },
+      "sm": { "$value": "{radius.4}" },
+      "md": { "$value": "{radius.8}" },
+      "lg": { "$value": "{radius.12}" },
+      "xl": { "$value": "{radius.24}" }
+    },
+    "control": { "$value": "{radius.8}", "$description": "Buttons, inputs, chips. Maps to shadcn --radius." }
+  },
+  "stroke": {
+    "$type": "dimension",
+    "xxs": { "$value": "{border-width.1}" },
+    "xs": { "$value": "{border-width.2}" },
+    "sm": { "$value": "{border-width.3}" },
+    "md": { "$value": "{border-width.4}" },
+    "lg": { "$value": "{border-width.6}" }
+  },
+  "focus": {
+    "$type": "dimension",
+    "width": { "$value": "{border-width.2}" },
+    "offset": {
+      "small": { "$value": "1px" },
+      "medium": { "$value": "2px" },
+      "large": { "$value": "3px" }
+    }
+  }
+}

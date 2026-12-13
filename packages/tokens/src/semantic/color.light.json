@@ -1,0 +1,102 @@
+{
+  "color": {
+    "$type": "color",
+    "bg": {
+      "default": { "$value": "{color.white}", "$description": "Page background" },
+      "subtle": { "$value": "{color.brand.warm-white}", "$description": "Secondary background, sections, table stripes" },
+      "muted": { "$value": "{color.brand.horizon}", "$description": "Gray fills, disabled fields" },
+      "hover": { "$value": "{color.neutral.5}", "$description": "Row and menu-item hover (shadcn --accent)" },
+      "info": { "$value": "{color.brand.sky-blue}", "$description": "Informational emphasis background" },
+      "inverse": { "$value": "{color.brand.warm-gray}" }
+    },
+    "surface": {
+      "raised": { "$value": "{color.white}", "$description": "Cards, paper, popovers" }
+    },
+    "text": {
+      "default": { "$value": "{color.brand.warm-gray}", "$description": "Body text. The only approved text color in the 2026 brand." },
+      "heading": { "$value": "{color.brand.warm-gray}", "$description": "Headings. Was #002677 (dark blue) in optum-v2." },
+      "muted": { "$value": "{color.neutral.56}", "$description": "Secondary text. 4.96:1 on white." },
+      "disabled": { "$value": "{color.neutral.30}", "$description": "Disabled text. Exempt from contrast minimums." },
+      "link": { "$value": "{color.brand.warm-gray}", "$description": "Links are underlined Warm Gray; the 2026 palette has no link blue. Was #0C55B8." },
+      "link-hover": { "$value": "{color.neutral.90}" },
+      "on-primary": { "$value": "{color.white}" },
+      "on-accent": { "$value": "{color.brand.warm-gray}", "$description": "Text on Optum Orange: 3.68:1, large text (24px+, or 18.66px+ bold) only." },
+      "inverse": { "$value": "{color.white}" }
+    },
+    "icon": {
+      "default": { "$value": "{color.brand.warm-gray}" },
+      "accent": { "$value": "{color.brand.orange}", "$description": "Decorative or paired-with-label icons only (3.0:1 on white)." }
+    },
+    "border": {
+      "subtle": { "$value": "{color.neutral.10}", "$description": "Dividers. Decorative, no contrast minimum." },
+      "default": { "$value": "{color.neutral.20}", "$description": "Card and container outlines" },
+      "input": { "$value": "{color.neutral.56}", "$description": "Form-field outlines. Needs 3:1, measures 4.96:1." },
+      "strong": { "$value": "{color.brand.warm-gray}" }
+    },
+    "action": {
+      "primary": {
+        "bg": { "$value": "{color.brand.warm-gray}", "$description": "Primary button fill. Optum Orange fails with white text (3.0:1)." },
+        "bg-hover": { "$value": "{color.neutral.80}" },
+        "bg-pressed": { "$value": "{color.neutral.90}" },
+        "fg": { "$value": "{color.white}", "$description": "11.04:1 on action.primary.bg" },
+        "subtle": { "$value": "{color.brand.dawn-orange}", "$description": "Light primary tint for hover and selected backgrounds" }
+      },
+      "secondary": {
+        "bg": { "$value": "{color.brand.horizon}" },
+        "bg-hover": { "$value": "{color.neutral.10}" },
+        "fg": { "$value": "{color.brand.warm-gray}" }
+      },
+      "selected": {
+        "bg": { "$value": "{color.brand.dawn-orange}", "$description": "Selected rows, chips, nav items" }
+      },
+      "disabled": {
+        "bg": { "$value": "{color.neutral.10}" },
+        "fg": { "$value": "{color.neutral.30}" }
+      }
+    },
+    "accent": {
+      "brand": { "$value": "{color.brand.orange}", "$description": "Brand signal: rules, markers, progress, logo. Never text." }
+    },
+    "focus": {
+      "ring": { "$value": "{color.brand.dark-orange}", "$description": "4.5:1 on white. Optum Orange is exactly 3.0:1, too close to the minimum." },
+      "ring-inverse": { "$value": "{color.white}", "$description": "Focus ring on dark or high-contrast surfaces" }
+    },
+    "feedback": {
+      "error": {
+        "solid": { "$value": "{color.alert.red}" },
+        "fg": { "$value": "{color.alert.red}", "$description": "Error text and icons. 6.27:1 on white." },
+        "bg": { "$value": "{color.tint.error}" },
+        "on-solid": { "$value": "{color.white}" }
+      },
+      "warning": {
+        "solid": { "$value": "{color.alert.yellow}" },
+        "fg": { "$value": "{color.alert.yellow-outline}", "$description": "Outline and icon. Pair with a label; 3.19:1 on white." },
+        "bg": { "$value": "{color.tint.warning}" },
+        "on-solid": { "$value": "{color.brand.warm-gray}", "$description": "optum-v2 used white on #F5B700 (1.9:1, failing). Warm Gray measures 9.88:1." }
+      },
+      "success": {
+        "solid": { "$value": "{color.alert.green}" },
+        "fg": { "$value": "{color.alert.green-outline}", "$description": "Outline and icon. Pair with a label; 3.07:1 on white." },
+        "bg": { "$value": "{color.tint.success}" },
+        "on-solid": { "$value": "{color.brand.warm-gray}" }
+      },
+      "info": {
+        "solid": { "$value": "{color.brand.sky-blue}", "$description": "The brand has no info color. Sky Blue fill, Warm Gray text, always with an icon." },
+        "fg": { "$value": "{color.brand.warm-gray}" },
+        "bg": { "$value": "{color.tint.info}" },
+        "on-solid": { "$value": "{color.brand.warm-gray}" }
+      }
+    },
+    "dataviz": {
+      "1": { "$value": "{color.dataviz.turquoise}" },
+      "2": { "$value": "{color.dataviz.pink}" },
+      "3": { "$value": "{color.dataviz.purple}" },
+      "4": { "$value": "{color.dataviz.tangerine}" },
+      "5": { "$value": "{color.dataviz.sapphire}" },
+      "6": { "$value": "{color.dataviz.gray}" }
+    },
+    "overlay": {
+      "scrim": { "$value": "#1A191680", "$description": "Modal backdrop, neutral 90 at 50%" }
+    }
+  }
+}

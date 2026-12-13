@@ -19,6 +19,7 @@
     "commit": "cz",
     "app:playground": "yarn workspace @optum-mcp/apps-playground",
     "pkg:ui": "yarn workspace @optum-mcp/bc-component-lib",
+    "pkg:tokens": "yarn workspace @optum-mcp/tokens",
     "lint": "yarn workspaces foreach --all run lint",
     "lint:fix": "yarn workspaces foreach --all run lint:fix",
     "format": "yarn workspaces foreach --all run format --write",

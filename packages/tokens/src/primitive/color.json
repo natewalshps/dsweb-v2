@@ -1,0 +1,66 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Primitive palette. Never referenced by components directly; semantic tokens point here. $extensions.optum.source marks where each value came from: brand-2026 (Optum 2026 brand guide), generated (derived for UI states, needs brand approval), v2 (carried over from optum-v2.json).",
+    "white": { "$value": "#FFFFFF", "$extensions": { "optum": { "source": "brand-2026" } } },
+    "black": { "$value": "#000000", "$extensions": { "optum": { "source": "v2" } } },
+    "brand": {
+      "warm-gray": { "$value": "#3D3C38", "$description": "The only approved text color. Also primary actions.", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "warm-white": { "$value": "#FAF8F2", "$description": "Secondary background. Never the only carrier of meaning.", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "horizon": { "$value": "#EDE8E0", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "orange": { "$value": "#FF612B", "$description": "Accent only. Never text, never under white text (3.0:1).", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "dark-orange": { "$value": "#D74120", "$description": "Tone-on-tone with Optum Orange. 4.5:1 on white.", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "dawn-orange": { "$value": "#FFD1AB", "$description": "Soft accent that may sit behind text.", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "sunset-orange": { "$value": "#F9A667", "$description": "Only ever paired with Sky Blue nearby.", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "sky-blue": { "$value": "#D9F6FA", "$extensions": { "optum": { "source": "brand-2026" } } }
+    },
+    "neutral": {
+      "$description": "Warm neutral ramp. Each step keeps the OKLab lightness of the matching cool step in optum-v2 neutral.*, re-hued to Warm Gray (hue 95, chroma 0.007), so contrast against white is unchanged step for step.",
+      "2": { "$value": "#FCFAF4", "$extensions": { "optum": { "source": "generated", "replaces": "#FAFAFA" } } },
+      "5": { "$value": "#F4F2EC", "$extensions": { "optum": { "source": "generated", "replaces": "#F2F2F2" } } },
+      "10": { "$value": "#E7E5DF", "$extensions": { "optum": { "source": "generated", "replaces": "#E5E5E6" } } },
+      "20": { "$value": "#CDCCC7", "$extensions": { "optum": { "source": "generated", "replaces": "#CBCCCD" } } },
+      "30": { "$value": "#B3B2AD", "$extensions": { "optum": { "source": "generated", "replaces": "#B1B2B4" } } },
+      "42": { "$value": "#95948F", "$extensions": { "optum": { "source": "generated", "replaces": "#929496" } } },
+      "56": { "$value": "#71706B", "$extensions": { "optum": { "source": "generated", "replaces": "#6E7072" } } },
+      "70": { "$value": "#4E4D49", "$extensions": { "optum": { "source": "generated", "replaces": "#4B4D4F" } } },
+      "80": { "$value": "#34332F", "$extensions": { "optum": { "source": "generated", "replaces": "#323334" } } },
+      "90": { "$value": "#1A1916", "$extensions": { "optum": { "source": "generated", "replaces": "#19191A" } } }
+    },
+    "night": {
+      "$description": "Dark-mode surfaces. Starting point only; dark mode is not yet in scope to ship.",
+      "base": { "$value": "#2A2926", "$extensions": { "optum": { "source": "generated" } } },
+      "raised": { "$value": "#33322E", "$extensions": { "optum": { "source": "generated" } } },
+      "hover": { "$value": "#4A4843", "$extensions": { "optum": { "source": "generated" } } },
+      "muted-text": { "$value": "#CFCBC2", "$extensions": { "optum": { "source": "generated" } } },
+      "orange": { "$value": "#FF8A5C", "$extensions": { "optum": { "source": "generated" } } },
+      "dawn": { "$value": "#5C3A2A", "$extensions": { "optum": { "source": "generated" } } },
+      "sky": { "$value": "#24464A", "$extensions": { "optum": { "source": "generated" } } },
+      "red": { "$value": "#FF8A80", "$extensions": { "optum": { "source": "generated" } } }
+    },
+    "alert": {
+      "$description": "Brand alert colors. White backgrounds only; yellow and green need their outline color for contrast.",
+      "red": { "$value": "#C40000", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "yellow": { "$value": "#FFF84F", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "yellow-outline": { "$value": "#AD8D01", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "green": { "$value": "#61D661", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "green-outline": { "$value": "#03AB03", "$extensions": { "optum": { "source": "brand-2026" } } }
+    },
+    "tint": {
+      "$description": "Pale alert backgrounds carried from optum-v2 (the 2026 guide defines none).",
+      "error": { "$value": "#FCF0F0", "$extensions": { "optum": { "source": "v2" } } },
+      "warning": { "$value": "#FEF9EA", "$extensions": { "optum": { "source": "v2" } } },
+      "success": { "$value": "#EFF6EF", "$extensions": { "optum": { "source": "v2" } } },
+      "info": { "$value": "#EFFAFC", "$extensions": { "optum": { "source": "v2" } } }
+    },
+    "dataviz": {
+      "$description": "Charts only. Never text, backgrounds or generic accents.",
+      "turquoise": { "$value": "#15A796", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "pink": { "$value": "#C72887", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "purple": { "$value": "#8061BC", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "tangerine": { "$value": "#E4780C", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "sapphire": { "$value": "#1E82CB", "$extensions": { "optum": { "source": "brand-2026" } } },
+      "gray": { "$value": "#7D7F81", "$extensions": { "optum": { "source": "brand-2026" } } }
+    }
+  }
+}

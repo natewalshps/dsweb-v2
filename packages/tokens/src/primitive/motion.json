@@ -1,0 +1,23 @@
+{
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "fast": { "$value": "120ms", "$description": "Toggles, hover, small state changes" },
+      "base": { "$value": "200ms", "$description": "Most component transitions" },
+      "slow": { "$value": "320ms", "$description": "Panels, drawers, page-level reveals" }
+    },
+    "ease": {
+      "$type": "cubicBezier",
+      "standard": { "$value": [0.2, 0, 0, 1] },
+      "enter": { "$value": [0, 0, 0, 1] },
+      "exit": { "$value": [0.3, 0, 1, 1] }
+    },
+    "spring": {
+      "$type": "spring",
+      "$description": "Motion (motion/react) spring presets. Custom type: excluded from CSS output, exported to JS only.",
+      "snappy": { "$value": { "stiffness": 500, "damping": 35 }, "$description": "Toggles, chips, small controls" },
+      "gentle": { "$value": { "stiffness": 260, "damping": 30 }, "$description": "Panels, accordions, cards" },
+      "expressive": { "$value": { "stiffness": 180, "damping": 18 }, "$description": "Optum Assistant entry and response reveal only" }
+    }
+  }
+}

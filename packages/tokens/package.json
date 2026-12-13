@@ -1,0 +1,43 @@
+{
+  "name": "@optum-mcp/tokens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Design tokens for the OptumRx component libraries: one DTCG source, built for MUI and shadcn / Smooth UI",
+  "main": "./dist/js/index.js",
+  "types": "./dist/js/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/js/index.d.ts",
+      "import": "./dist/js/index.js"
+    },
+    "./motion": {
+      "types": "./dist/js/motion.d.ts",
+      "import": "./dist/js/motion.js"
+    },
+    "./css": "./dist/css/tokens.css",
+    "./css/dark": "./dist/css/tokens.dark.css",
+    "./shadcn.css": "./dist/shadcn/theme.css",
+    "./mui/optum-2026.json": "./dist/mui/optum-2026.json",
+    "./mui/foundations.json": "./dist/mui/foundations.json",
+    "./json/*": "./dist/json/*"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build/build.mjs && node build/contrast.mjs",
+    "build:tokens": "node build/build.mjs",
+    "check:contrast": "node build/contrast.mjs",
+    "compose:mui": "node build/compose-mui.mjs",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "rimraf": "^6.1.2",
+    "style-dictionary": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Dark mode. Same paths as color.light.json. Values are a starting point; dark mode is not in scope to ship yet.",
+    "bg": {
+      "default": { "$value": "{color.night.base}" },
+      "subtle": { "$value": "{color.night.raised}" },
+      "muted": { "$value": "{color.night.hover}" },
+      "hover": { "$value": "{color.night.hover}" },
+      "info": { "$value": "{color.night.sky}" },
+      "inverse": { "$value": "{color.brand.warm-white}" }
+    },
+    "surface": {
+      "raised": { "$value": "{color.night.raised}" }
+    },
+    "text": {
+      "default": { "$value": "{color.brand.warm-white}" },
+      "heading": { "$value": "{color.brand.warm-white}" },
+      "muted": { "$value": "{color.night.muted-text}" },
+      "disabled": { "$value": "{color.neutral.56}" },
+      "link": { "$value": "{color.brand.warm-white}" },
+      "link-hover": { "$value": "{color.white}" },
+      "on-primary": { "$value": "{color.night.base}" },
+      "on-accent": { "$value": "{color.night.base}" },
+      "inverse": { "$value": "{color.brand.warm-gray}" }
+    },
+    "icon": {
+      "default": { "$value": "{color.brand.warm-white}" },
+      "accent": { "$value": "{color.night.orange}" }
+    },
+    "border": {
+      "subtle": { "$value": "{color.night.hover}" },
+      "default": { "$value": "{color.neutral.70}" },
+      "input": { "$value": "{color.neutral.30}" },
+      "strong": { "$value": "{color.brand.warm-white}" }
+    },
+    "action": {
+      "primary": {
+        "bg": { "$value": "{color.brand.warm-white}" },
+        "bg-hover": { "$value": "{color.white}" },
+        "bg-pressed": { "$value": "{color.brand.horizon}" },
+        "fg": { "$value": "{color.night.base}" },
+        "subtle": { "$value": "{color.night.dawn}" }
+      },
+      "secondary": {
+        "bg": { "$value": "{color.night.hover}" },
+        "bg-hover": { "$value": "{color.neutral.70}" },
+        "fg": { "$value": "{color.brand.warm-white}" }
+      },
+      "selected": {
+        "bg": { "$value": "{color.night.dawn}" }
+      },
+      "disabled": {
+        "bg": { "$value": "{color.night.raised}" },
+        "fg": { "$value": "{color.neutral.56}" }
+      }
+    },
+    "accent": {
+      "brand": { "$value": "{color.brand.orange}" }
+    },
+    "focus": {
+      "ring": { "$value": "{color.night.orange}" },
+      "ring-inverse": { "$value": "{color.night.base}" }
+    },
+    "feedback": {
+      "error": {
+        "solid": { "$value": "{color.alert.red}" },
+        "fg": { "$value": "{color.night.red}" },
+        "bg": { "$value": "{color.night.raised}" },
+        "on-solid": { "$value": "{color.white}" }
+      },
+      "warning": {
+        "solid": { "$value": "{color.alert.yellow}" },
+        "fg": { "$value": "{color.alert.yellow}" },
+        "bg": { "$value": "{color.night.raised}" },
+        "on-solid": { "$value": "{color.brand.warm-gray}" }
+      },
+      "success": {
+        "solid": { "$value": "{color.alert.green}" },
+        "fg": { "$value": "{color.alert.green}" },
+        "bg": { "$value": "{color.night.raised}" },
+        "on-solid": { "$value": "{color.brand.warm-gray}" }
+      },
+      "info": {
+        "solid": { "$value": "{color.night.sky}" },
+        "fg": { "$value": "{color.brand.warm-white}" },
+        "bg": { "$value": "{color.night.raised}" },
+        "on-solid": { "$value": "{color.brand.warm-white}" }
+      }
+    },
+    "dataviz": {
+      "1": { "$value": "{color.dataviz.turquoise}" },
+      "2": { "$value": "{color.dataviz.pink}" },
+      "3": { "$value": "{color.dataviz.purple}" },
+      "4": { "$value": "{color.dataviz.tangerine}" },
+      "5": { "$value": "{color.dataviz.sapphire}" },
+      "6": { "$value": "{color.dataviz.gray}" }
+    },
+    "overlay": {
+      "scrim": { "$value": "#000000A6" }
+    }
+  }
+}
